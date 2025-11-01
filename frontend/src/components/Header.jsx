@@ -22,6 +22,13 @@ const Header = () => {
     }
   };
 
+  const handleLogout = () => {
+    localStorage.removeItem('user');
+    setUser(null);
+    navigate('/');
+    window.location.reload();
+  };
+
   return (
     <header className="bg-white border-b border-gray-200 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -60,13 +67,42 @@ const Header = () => {
             </nav>
 
             <div className="hidden md:flex items-center space-x-3">
-              <button className="relative p-2 text-gray-600 hover:text-green-600 transition-colors">
-                <Bell className="w-5 h-5" />
-                <span className="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
-              </button>
-              <Button className="bg-gray-900 hover:bg-gray-800 text-white">
-                Sign In
-              </Button>
+              {user ? (
+                <>
+                  {user.role === 'admin' && (
+                    <Link to="/admin/dashboard">
+                      <Button variant="outline" size="sm">
+                        <LayoutDashboard className="w-4 h-4 mr-2" />
+                        Dashboard
+                      </Button>
+                    </Link>
+                  )}
+                  <button className="relative p-2 text-gray-600 hover:text-green-600 transition-colors">
+                    <Bell className="w-5 h-5" />
+                    <span className="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+                  </button>
+                  <div className="flex items-center space-x-2">
+                    <div className="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center">
+                      <User className="w-5 h-5 text-white" />
+                    </div>
+                    <span className="text-sm font-medium text-gray-700">{user.name}</span>
+                  </div>
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={handleLogout}
+                    className="text-red-600 hover:text-red-700"
+                  >
+                    <LogOut className="w-4 h-4" />
+                  </Button>
+                </>
+              ) : (
+                <Link to="/signin">
+                  <Button className="bg-gray-900 hover:bg-gray-800 text-white">
+                    Sign In
+                  </Button>
+                </Link>
+              )}
             </div>
 
             <button
@@ -78,6 +114,41 @@ const Header = () => {
           </div>
         </div>
       </div>
+
+      {/* Mobile Menu */}
+      {mobileMenuOpen && (
+        <div className="md:hidden bg-white border-t border-gray-200">
+          <nav className="px-4 py-4 space-y-3">
+            <Link to="/tutorials" className="block py-2 text-gray-700 hover:text-green-600 font-medium">
+              Tutorials
+            </Link>
+            <Link to="/courses" className="block py-2 text-gray-700 hover:text-green-600 font-medium">
+              Courses
+            </Link>
+            <Link to="/practice" className="block py-2 text-gray-700 hover:text-green-600 font-medium">
+              Practice
+            </Link>
+            {user ? (
+              <>
+                {user.role === 'admin' && (
+                  <Link to="/admin/dashboard" className="block py-2 text-gray-700 hover:text-green-600 font-medium">
+                    Dashboard
+                  </Link>
+                )}
+                <button onClick={handleLogout} className="w-full text-left py-2 text-red-600 hover:text-red-700 font-medium">
+                  Logout
+                </button>
+              </>
+            ) : (
+              <Link to="/signin">
+                <Button className="w-full bg-gray-900 hover:bg-gray-800 text-white mt-4">
+                  Sign In
+                </Button>
+              </Link>
+            )}
+          </nav>
+        </div>
+      )}
     </header>
   );
 };
