@@ -1,12 +1,21 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { Clock, Eye } from 'lucide-react';
 import { Card } from '../components/ui/card';
-import { categories, articles } from '../mockData';
+import { categories, articles as mockArticles } from '../mockData';
 
 const CategoryPage = () => {
   const { slug } = useParams();
+  const [articles, setArticles] = useState([]);
   const category = categories.find(c => c.slug === slug);
+
+  useEffect(() => {
+    // Combine mock articles with localStorage articles
+    const savedArticles = JSON.parse(localStorage.getItem('articles') || '[]');
+    const allArticles = [...mockArticles, ...savedArticles];
+    setArticles(allArticles);
+  }, []);
+
   const categoryArticles = articles.filter(a => a.category === slug);
 
   if (!category) {
