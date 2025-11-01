@@ -298,11 +298,93 @@ export const practiceProblems = [
     difficulty: 'Easy',
     category: 'Arrays',
     description: 'Given an array of integers, return indices of the two numbers that add up to a specific target.'
+  },
+  {
+    id: 2,
+    title: 'Reverse Linked List',
+    difficulty: 'Medium',
+    category: 'Linked List',
+    description: 'Reverse a singly linked list.'
+  },
+  {
+    id: 3,
+    title: 'Binary Tree Level Order Traversal',
+    difficulty: 'Medium',
+    category: 'Trees',
+    description: 'Given a binary tree, return the level order traversal of its nodes values.'
+  },
+  {
+    id: 4,
+    title: 'Maximum Subarray',
+    difficulty: 'Easy',
+    category: 'Dynamic Programming',
+    description: 'Find the contiguous subarray with the largest sum.'
+  },
+  {
+    id: 5,
+    title: 'Valid Parentheses',
+    difficulty: 'Easy',
+    category: 'Stack',
+    description: 'Given a string containing just the characters "(", ")", "{", "}", "[" and "]", determine if the input string is valid.'
+  },
+  {
+    id: 6,
+    title: 'Merge Two Sorted Lists',
+    difficulty: 'Easy',
+    category: 'Linked List',
+    description: 'Merge two sorted linked lists and return it as a sorted list.'
+  },
+  {
+    id: 7,
+    title: 'Longest Substring Without Repeating',
+    difficulty: 'Medium',
+    category: 'Strings',
+    description: 'Find the length of the longest substring without repeating characters.'
+  },
+  {
+    id: 8,
+    title: 'Implement Queue using Stacks',
+    difficulty: 'Easy',
+    category: 'Queue',
+    description: 'Implement a first in first out (FIFO) queue using only two stacks.'
+  },
+  {
+    id: 9,
+    title: 'Find Peak Element',
+    difficulty: 'Medium',
+    category: 'Binary Search',
+    description: 'A peak element is an element that is strictly greater than its neighbors.'
+  },
+  {
+    id: 10,
+    title: 'Clone Graph',
+    difficulty: 'Hard',
+    category: 'Graph',
+    description: 'Return a deep copy of the graph.'
+  },
+  {
+    id: 11,
+    title: 'Word Break',
+    difficulty: 'Medium',
+    category: 'Dynamic Programming',
+    description: 'Given a string s and a dictionary of strings wordDict, return true if s can be segmented.'
+  },
+  {
+    id: 12,
+    title: 'Merge Intervals',
+    difficulty: 'Medium',
+    category: 'Arrays',
+    description: 'Given an array of intervals, merge all overlapping intervals.'
   }
 ];
 
 export const courses = [
   { id: 1, name: '21 MERN Projects', price: 'Free', duration: '4 weeks' },
   { id: 2, name: 'Master DS & ML', price: '$99', duration: '12 weeks' },
-  { id: 3, name: 'Master DevOps', price: '$79', duration: '8 weeks' }
+  { id: 3, name: 'Master DevOps', price: '$79', duration: '8 weeks' },
+  { id: 4, name: 'Full Stack Development', price: '$149', duration: '16 weeks' },
+  { id: 5, name: 'Python for Data Science', price: '$89', duration: '10 weeks' },
+  { id: 6, name: 'Java Spring Boot', price: '$119', duration: '14 weeks' },
+  { id: 7, name: 'React & Redux Mastery', price: '$79', duration: '8 weeks' },
+  { id: 8, name: 'System Design Interview', price: '$129', duration: '6 weeks' }
 ];
