@@ -9,22 +9,39 @@ import ArticleDetail from "./pages/ArticleDetail";
 import Practice from "./pages/Practice";
 import Tutorials from "./pages/Tutorials";
 import Courses from "./pages/Courses";
+import SignIn from "./pages/SignIn";
+import SignUp from "./pages/SignUp";
+import AdminDashboard from "./pages/AdminDashboard";
 
 function App() {
   return (
     <div className="App">
       <BrowserRouter>
-        <Header />
-        <CategoryNav />
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/category/:slug" element={<CategoryPage />} />
-          <Route path="/article/:slug" element={<ArticleDetail />} />
-          <Route path="/practice" element={<Practice />} />
-          <Route path="/tutorials" element={<Tutorials />} />
-          <Route path="/courses" element={<Courses />} />
+          {/* Auth Routes - No Header/Footer */}
+          <Route path="/signin" element={<SignIn />} />
+          <Route path="/signup" element={<SignUp />} />
+          
+          {/* Admin Routes - No CategoryNav */}
+          <Route path="/admin/dashboard" element={<AdminDashboard />} />
+          
+          {/* Main Routes - With Header, CategoryNav, Footer */}
+          <Route path="/*" element={
+            <>
+              <Header />
+              <CategoryNav />
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/category/:slug" element={<CategoryPage />} />
+                <Route path="/article/:slug" element={<ArticleDetail />} />
+                <Route path="/practice" element={<Practice />} />
+                <Route path="/tutorials" element={<Tutorials />} />
+                <Route path="/courses" element={<Courses />} />
+              </Routes>
+              <Footer />
+            </>
+          } />
         </Routes>
-        <Footer />
       </BrowserRouter>
     </div>
   );
