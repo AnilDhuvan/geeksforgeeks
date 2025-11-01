@@ -23,11 +23,271 @@ export const articles = [
     category: 'dsa',
     categoryName: 'DSA',
     excerpt: 'Learn the fundamentals of data structures and why they are important in programming.',
-    content: '# Introduction to Data Structures\n\nData structures are fundamental concepts in computer science that allow us to organize and store data efficiently.\n\n## What are Data Structures?\n\nA data structure is a particular way of organizing data in a computer so that it can be used effectively.',
+    content: `# Introduction to Data Structures
+
+Data structures are fundamental concepts in computer science that allow us to organize and store data efficiently.
+
+## What are Data Structures?
+
+A data structure is a particular way of organizing data in a computer so that it can be used effectively. The idea is to reduce the space and time complexities of different tasks.
+
+## Types of Data Structures
+
+### 1. Linear Data Structures
+- Arrays
+- Linked Lists
+- Stacks
+- Queues
+
+### 2. Non-Linear Data Structures
+- Trees
+- Graphs
+- Hash Tables
+
+## Example: Array Implementation
+
+\`\`\`python
+# Creating an array in Python
+arr = [1, 2, 3, 4, 5]
+
+# Accessing elements
+print(arr[0])  # Output: 1
+
+# Adding elements
+arr.append(6)
+
+# Iterating through array
+for element in arr:
+    print(element)
+\`\`\`
+
+## Time Complexity
+
+| Operation | Time Complexity |
+|-----------|----------------|
+| Access    | O(1)           |
+| Search    | O(n)           |
+| Insertion | O(n)           |
+| Deletion  | O(n)           |
+
+## Conclusion
+
+Understanding data structures is crucial for writing efficient code and solving complex problems.`,
     author: 'GeeksforGeeks',
     publishedDate: '2025-01-15',
     views: 15420,
     readTime: 5
+  },
+  {
+    id: 2,
+    title: 'Python Programming Language Tutorial',
+    slug: 'python-programming-language',
+    category: 'python',
+    categoryName: 'Python',
+    excerpt: 'Master Python programming from basics to advanced concepts with practical examples.',
+    content: `# Python Programming Language
+
+Python is a high-level, interpreted programming language known for its simplicity and versatility.
+
+## Why Learn Python?
+
+- **Easy to Learn**: Simple and readable syntax
+- **Versatile**: Used in web development, data science, AI, automation
+- **Large Community**: Extensive libraries and frameworks
+- **High Demand**: One of the most sought-after programming languages
+
+## Getting Started
+
+### Your First Python Program
+
+\`\`\`python
+# Hello World in Python
+print("Hello, World!")
+\`\`\`
+
+## Variables and Data Types
+
+\`\`\`python
+# Variables in Python
+name = "John"           # String
+age = 25               # Integer
+height = 5.9           # Float
+is_student = True      # Boolean
+
+print(f"Name: {name}, Age: {age}")
+\`\`\`
+
+## Control Structures
+
+### If-Else Statement
+
+\`\`\`python
+age = 18
+
+if age >= 18:
+    print("You are an adult")
+else:
+    print("You are a minor")
+\`\`\`
+
+### Loops
+
+\`\`\`python
+# For loop
+for i in range(5):
+    print(i)
+
+# While loop
+count = 0
+while count < 5:
+    print(count)
+    count += 1
+\`\`\`
+
+## Functions
+
+\`\`\`python
+def greet(name):
+    return f"Hello, {name}!"
+
+result = greet("Alice")
+print(result)  # Output: Hello, Alice!
+\`\`\`
+
+## Conclusion
+
+Python is an excellent language for beginners and professionals alike. Start coding today!`,
+    author: 'GeeksforGeeks',
+    publishedDate: '2025-01-20',
+    views: 32500,
+    readTime: 10
+  },
+  {
+    id: 3,
+    title: 'Java Programming Basics',
+    slug: 'java-programming-basics',
+    category: 'java',
+    categoryName: 'Java',
+    excerpt: 'Learn Java fundamentals including OOP concepts, syntax, and best practices.',
+    content: `# Java Programming Basics
+
+Java is a versatile, object-oriented programming language used for building enterprise applications.
+
+## Hello World Program
+
+\`\`\`java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+\`\`\`
+
+## Variables and Data Types
+
+\`\`\`java
+int age = 25;
+double price = 99.99;
+String name = "John";
+boolean isActive = true;
+\`\`\``,
+    author: 'GeeksforGeeks',
+    publishedDate: '2025-01-18',
+    views: 28300,
+    readTime: 8
+  },
+  {
+    id: 4,
+    title: 'Web Development Roadmap 2025',
+    slug: 'web-development-roadmap',
+    category: 'web-dev',
+    categoryName: 'Web Development',
+    excerpt: 'Complete guide to becoming a full-stack web developer in 2025.',
+    content: `# Web Development Roadmap 2025
+
+## Frontend Development
+
+### Essential Technologies
+1. HTML5
+2. CSS3
+3. JavaScript (ES6+)
+4. React.js
+5. TypeScript
+
+## Backend Development
+
+### Languages
+- Node.js
+- Python (Django/Flask)
+- Java (Spring Boot)`,
+    author: 'GeeksforGeeks',
+    publishedDate: '2025-01-22',
+    views: 45600,
+    readTime: 12
+  },
+  {
+    id: 5,
+    title: 'Machine Learning Fundamentals',
+    slug: 'machine-learning-fundamentals',
+    category: 'ml',
+    categoryName: 'Machine Learning',
+    excerpt: 'Introduction to machine learning concepts, algorithms, and applications.',
+    content: `# Machine Learning Fundamentals
+
+## What is Machine Learning?
+
+Machine Learning is a subset of AI that enables systems to learn and improve from experience.
+
+## Types of Machine Learning
+
+1. **Supervised Learning**: Learning from labeled data
+2. **Unsupervised Learning**: Finding patterns in unlabeled data
+3. **Reinforcement Learning**: Learning through trial and error
+
+## Example: Linear Regression
+
+\`\`\`python
+import numpy as np
+from sklearn.linear_model import LinearRegression
+
+X = np.array([[1], [2], [3], [4], [5]])
+y = np.array([2, 4, 6, 8, 10])
+
+model = LinearRegression()
+model.fit(X, y)
+
+prediction = model.predict([[6]])
+print(prediction)
+\`\`\``,
+    author: 'GeeksforGeeks',
+    publishedDate: '2025-01-25',
+    views: 38900,
+    readTime: 15
+  },
+  {
+    id: 6,
+    title: 'System Design Basics',
+    slug: 'system-design-basics',
+    category: 'system-design',
+    categoryName: 'System Design',
+    excerpt: 'Learn the fundamentals of designing scalable and reliable systems.',
+    content: `# System Design Basics
+
+## Key Concepts
+
+### 1. Scalability
+- Horizontal Scaling
+- Vertical Scaling
+- Load Balancing
+
+### 2. Database Design
+- SQL vs NoSQL
+- Sharding
+- Replication`,
+    author: 'GeeksforGeeks',
+    publishedDate: '2025-01-28',
+    views: 52100,
+    readTime: 20
   }
 ];
 
